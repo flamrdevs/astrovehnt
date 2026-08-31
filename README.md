@@ -1,3 +1,5 @@
+
+
 # astrovehnt
 
 Bento Portfolio Template using Astro, React & TailwindCSS
@@ -56,7 +58,7 @@ import coloradix /*, { import the colors you want }*/ from "@coloradix/tailwindc
 
 #### Theme
 
-Set light / Dark mode by the html data attibute
+Set light / Dark mode by the html data attribute
 
 `src/components/HTML.astro`
 
